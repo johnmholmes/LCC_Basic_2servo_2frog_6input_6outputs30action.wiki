@@ -50,3 +50,18 @@ You can see the two tabs highlighted here in "Yellow" and "Green" just for clari
 <img width="566" height="142" alt="servo pins" src="https://github.com/user-attachments/assets/a4c7cd90-6dc5-4d9c-a675-014d2810fa33" />
 
 - The description box allows for 23 characters to be used for Serov location to be stored.
+
+#### Servo Fine Control
+
+The node allows for 3 position to be set per servo. As you can see by the next 3  pictures. The three heading for "Closed Midpoint And Thrown" on a Mac look strange as they appear in the middle of the screen. My suggestion is to use the following terms for each position.
+
+- Position 1 or Closed.
+
+<img width="600" height="200" alt="closed" src="https://github.com/user-attachments/assets/b76b238f-a66f-4f91-b217-d91716cc2973" />
+
+- Your node will start up with the Position 1 tab highlighted as can be seen above.
+- The next thing you will notice is the Event ID for the Position 1. I will go into more details once we get into teaching events to make things happen on the layout.
+- The next thing is the slider for altering the servo position 1 end stop. Depending on how you have mounted the servo it may require you to go in either a anti-clockwise direction. In which case the slider will be moved to the left. making the angle setting a lower value. If you need to go in a clockwise direction. You mover the slider to the right. Resulting in a higher number.
+- Due to the delicate nature of smaller turnouts I would recommend you start of with very small adjustments. This is best done by using the small text box, rather than the slider. Often turnouts only need a small amount of movement to go from Closed to thrown. Depending on the hole used on the servo horn you can change the range of movement.
+- You can use your arrow keys also to move the slider if you wish. Just take care, as you could risk damage to your turnout.
+- Moving the sider will start the servo moving straight away. However the text box requires the value to be typed in and the the "Write" button to be clicked. The servo will then move to the new saved angle.
