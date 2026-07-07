@@ -1,4 +1,4 @@
-## Making The Node Yours
+## Making The Node Yours For Servos
 
 So after installing the firmware on to the ESP32 it comes with certain sections already filled in. 
 
