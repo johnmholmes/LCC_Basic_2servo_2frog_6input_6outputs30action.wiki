@@ -20,7 +20,7 @@ You only have the capability of setting one speed for both servos. This saves in
 <img width="700" height="167" alt="servo speed" src="https://github.com/user-attachments/assets/18d89c7a-8d32-458b-b6e4-102eb35706ab" />
 
 
-#### Please note 
+### Please note 
 
 You must power the servos from a separate 5 volt power supply. Failure to do this is likely to cause the ESP32 to reboot due to the current draw made by the servos. Also at 3.3 volts you are likely to see noise pick up from other electrical items on your layout. 
 
@@ -84,5 +84,16 @@ The same goes for Position 3 as for position 2 The servo will only move once you
 <img width="600" height="200" alt="Thrown" src="https://github.com/user-attachments/assets/a5035762-8868-4bf3-be85-a329e44387ec" />
 
 - Once you have triggered it once you can then adjust the end stop position that suites you turnouts needs.
+
+#### Servo Extra Events
+
+This section we see 4 extra events that are used for different things on the layout.
+
+<img width="600" height="200" alt="4 events" src="https://github.com/user-attachments/assets/8fdd596d-a739-4a44-9cf8-fcdb32f10103" />
+
+- The top event gets sent out when the servo reaches the Position 1 Closed angle. This can be used for getting an LED to light once the turnout is in the closed position.
+- The second on does the same when the turnout reaches the thrown position. Again handy if you want an LED to light once the turnout is in the thrown position.
+- The third is sent when the servo passes through the midpoint region towards the thrown position. Now you do not need to use this event for the Frog relay. As this is is controlled within the firmware. It uses D25 for servo 1 and D26 for servo 2. The pin will be in its HIGH State when in the Thrown position. So you need to wire the relay accordingly.
+- The final one is sent out when the servo is travelling in the opposite direction toward closed. The pin will be in its LOW State when in the Closed position. So you need to wire the relay accordingly.
 
 
