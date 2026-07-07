@@ -79,4 +79,10 @@ This you can change if you wish too. This maybe handy for animations.
 
 - Position 3 Thrown
 
+The same goes for Position 3 as for position 2 The servo will only move once you have change the angle slightly and used the "More and Trigger" command.
+
+<img width="600" height="200" alt="Thrown" src="https://github.com/user-attachments/assets/a5035762-8868-4bf3-be85-a329e44387ec" />
+
+- Once you have triggered it once you can then adjust the end stop position that suites you turnouts needs.
+
 
