@@ -65,3 +65,18 @@ The node allows for 3 position to be set per servo. As you can see by the next 3
 - Due to the delicate nature of smaller turnouts I would recommend you start of with very small adjustments. This is best done by using the small text box, rather than the slider. Often turnouts only need a small amount of movement to go from Closed to thrown. Depending on the hole used on the servo horn you can change the range of movement.
 - You can use your arrow keys also to move the slider if you wish. Just take care, as you could risk damage to your turnout.
 - Moving the sider will start the servo moving straight away. However the text box requires the value to be typed in and the the "Write" button to be clicked. The servo will then move to the new saved angle.
+
+
+- Position 2 Midpoint 
+
+This you can change if you wish too. This maybe handy for animations.
+
+<img width="600" height="200" alt="Midpoint" src="https://github.com/user-attachments/assets/85b4a159-2700-45dc-b3b4-f05e3d7b3074" />
+
+- If you want to change it angle moving the slider or typing into the text box will not cause the servo to move automatically. To get the servo to move we need to use the button marked "More" and select the "Trigger" as seen below. This will then move the servo for you.
+
+<img width="600" height="250" alt="more" src="https://github.com/user-attachments/assets/d4e7f7b6-525a-4f80-878e-e3e0a5f91e12" />
+
+- Position 3 Thrown
+
+
