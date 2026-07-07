@@ -11,3 +11,23 @@ The first section is the Node Name & the Node description.
 - The Node name can be changed to anything up to 19 characters in length.
 - The Description can be up to 23 characters in length.
 - Once you are happy with your choices you can click on the two "Write" buttons, or click on the "Save Changes" button at the bottom of the screen.
+- You can always come back and changes this in the future if you wish.
+
+### Turnout Servo Speed Configuration
+
+You only have the capability of setting one speed for both servos. This saves in adding more complexities to the firmware.
+
+<img width="700" height="167" alt="servo speed" src="https://github.com/user-attachments/assets/18d89c7a-8d32-458b-b6e4-102eb35706ab" />
+
+
+#### Please note 
+
+You must power the servos from a separate 5 volt power supply. Failure to do this is likely to cause the ESP32 to reboot due to the current draw made by the servos. Also at 3.3 volts you are likely to see noise pick up from other electrical items on your layout. 
+
+- The node comes with its value set at 20 which gives a nice sweep speed.
+- Going down to 5 offers the slowest movement for the servo.
+- Going to 50 will move the servo at the fast speed.
+- These setting we have found work the best.
+- If you move the slider the new value will automatically be saved to the ESP32 hardware.
+- If you type into the small box instead you will need to click on the "Write" button for the new value to be saved. The slider will then move to the new value.
+- If you type a value above the maximum value, it will drop down to the value of 50.
