@@ -12,7 +12,7 @@ I’ll demonstrate the process on **Windows**, but the general approach is simil
 
 1. Go to the repository’s main page.
 
-<img width="900" height="400" alt="git1" src="https://github.com/user-attachments/assets/c3801c3e-a799-4f30-a735-4b883f9cd9f7" />
+<img width="900" height="400" alt="Screenshot 2026-07-07 150928" src="https://github.com/user-attachments/assets/051577aa-dc30-4a9b-bc51-716101a9feb2" />
 
 #### Step 2: Download the Repository
 
