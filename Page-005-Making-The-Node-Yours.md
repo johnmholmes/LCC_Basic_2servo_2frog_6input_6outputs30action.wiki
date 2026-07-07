@@ -37,3 +37,16 @@ You must power the servos from a separate 5 volt power supply. Failure to do thi
 The firmware will start the servos at the 90 degree position. This is to allow the end user to set the servo horn correctly to suit their layout needs. If the servo is not in the 90 degree position from the factory. The servo will move very quickly to the 90 degree position. The slider only takes effect. Once the two end stop positions have been set.
 
 During normal operations when the node is powered up the servo will go to the 90 degree and then slowly move to the "Closed / Position 1" position. The term "Closed" and "Thrown" have been adopted as these are what are used within JMRI.
+
+#### Servo Pin Selection
+
+To allow you to control the 2 servos which must be connected to the correct data pins on the ESP32.
+
+- Servo 1 is attached to pin D32, The tab will be highlighted at first wen you open the node.
+- Servo 2 is attached to pin D33, To change to that servo you need to click on the tab to swap over to configuring that servo.
+
+You can see the two tabs highlighted here in "Yellow" and "Green" just for clarity.
+
+<img width="566" height="142" alt="servo pins" src="https://github.com/user-attachments/assets/a4c7cd90-6dc5-4d9c-a675-014d2810fa33" />
+
+- The description box allows for 23 characters to be used for Serov location to be stored.
