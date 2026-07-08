@@ -38,6 +38,8 @@ The firmware will start the servos at the 90 degree position. This is to allow t
 
 During normal operations when the node is powered up the servo will go to the "Closed / Position 1" position. The term "Closed" and "Thrown" have been adopted as these are what are used within JMRI.
 
+Also during normal operation the servos will be detached after moving to either of the set end points after 4 second. If you are calibrating the servo positions, the servo will stay attached until you trigger the servo to move between the two positions. Then it will detach again.
+
 #### Servo Pin Selection
 
 To allow you to control the 2 servos which must be connected to the correct data pins on the ESP32.
