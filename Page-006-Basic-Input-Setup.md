@@ -36,5 +36,15 @@ The inputs can send out its two associated events either instantly the input is 
 - The top slider is used when the sensor goes to its LOW (0 volt) state. 0 equals instant and 255 equals 25.5 seconds. Due to the multiplying factor of 100ms.
 - The bottom slider is used for the opposite state change.
 
+### Event ID's
+
+We have two events that allow us to control other devices, either on this node or other nodes on the Can bus network.
+
+<img width="600" height="182" alt="input ids" src="https://github.com/user-attachments/assets/24caabd0-6be3-40d2-acf0-f4df998ab348" />
+
+- The top one is used for when you press the button, or set your switch to go to 0 volts, or you sensor takes the ESP32 pin to 0 volts.
+- The lower one is for the opposite stage change. 
+- Note some infrared sensor go HIGH state when the have an object placed in front of them. So the logic would need to be reversed when teaching these events to other items.
+
 
 
