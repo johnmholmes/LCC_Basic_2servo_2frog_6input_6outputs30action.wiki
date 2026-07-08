@@ -36,7 +36,7 @@ You must power the servos from a separate 5 volt power supply. Failure to do thi
 
 The firmware will start the servos at the 90 degree position. This is to allow the end user to set the servo horn correctly to suit their layout needs. If the servo is not in the 90 degree position from the factory. The servo will move very quickly to the 90 degree position. The slider only takes effect. Once the two end stop positions have been set.
 
-During normal operations when the node is powered up the servo will go to the 90 degree and then slowly move to the "Closed / Position 1" position. The term "Closed" and "Thrown" have been adopted as these are what are used within JMRI.
+During normal operations when the node is powered up the servo will go to the "Closed / Position 1" position. The term "Closed" and "Thrown" have been adopted as these are what are used within JMRI.
 
 #### Servo Pin Selection
 
