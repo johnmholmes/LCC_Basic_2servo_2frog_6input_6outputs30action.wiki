@@ -24,5 +24,5 @@ The firmware supports two different modes that can be used for various types.
 <img width="600" height="170" alt="input 2" src="https://github.com/user-attachments/assets/bec78971-4994-4c9e-9d35-2bd486778338" />
 
 
--  Direct State Tracking (sensors or switches) This uses INPUT_PULLUP so the pins are held HIGH (3.3 volt State) by the ESP32 weak internal pull up resistors. This will send out the correct Event ID. Explained in the next stage.
+-  Direct State Tracking (sensors or switch) This uses INPUT_PULLUP so the pins are held HIGH (3.3 volt State) by the ESP32 weak internal pull up resistors. This will send out the correct Event ID. Explained in the next stage.
 -  Push Button Toggle State Change. This also uses the INPUT_PULLUP. So each press of the button, ground the pin to 0 volts. The logic state will send out the relevant Event. 
