@@ -26,3 +26,15 @@ The firmware supports two different modes that can be used for various types.
 
 -  Direct State Tracking (sensors or switch) This uses INPUT_PULLUP so the pins are held HIGH (3.3 volt State) by the ESP32 weak internal pull up resistors. This will send out the correct Event ID. Explained in the next stage.
 -  Push Button Toggle State Change. This also uses the INPUT_PULLUP. So each press of the button, ground the pin to 0 volts. The logic state will send out the relevant Event. 
+
+### Input Delay Settings
+
+The inputs can send out its two associated events either instantly the input is changed or delayed from 0 to 25.5 seconds. This is useful depending on what you are going to have another output doing.
+
+<img width="600" height="200" alt="input delays" src="https://github.com/user-attachments/assets/9fb55a8b-07b2-45d9-83e1-af95b8e5552f" />
+
+- The top slider is used when the sensor goes to its LOW (0 volt) state. 0 equals instant and 255 equals 25.5 seconds. Due to the multiplying factor of 100ms.
+- The bottom slider is used for the opposite state change.
+
+
+
