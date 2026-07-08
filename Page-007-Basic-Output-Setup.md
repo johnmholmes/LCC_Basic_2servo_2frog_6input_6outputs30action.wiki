@@ -14,3 +14,11 @@ Basic overview of what is an "Action" allows for each pin to be changed from the
 - Asynchronous Flashing, You can control the speed of the flashing with the sliders. Explained in more details later on in the document.
 - Double Strobe Flashing, Is another type of flashing.
 - Random Flicker, Might be handy for turning of lights inside or outside of a building.
+
+#### Action Group Tabs
+
+The 30 actions have been split into 3 groups of 10 actions as can be seen below.
+
+<img width="900" height="112" alt="action 1" src="https://github.com/user-attachments/assets/0eb933a1-9122-4407-a6fb-3c94ce868eff" />
+
+- Ensure you click on the right tab when teaching the events as you add more actions to the various output pins.
