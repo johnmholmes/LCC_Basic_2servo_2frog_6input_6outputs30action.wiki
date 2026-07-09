@@ -1,4 +1,4 @@
-# Welcome to the LCC_Basic_2servo_2frog_6input_6outputs30action wiki!
+# Welcome to the LCC Basic 2 servo 2 frog 6 input 6 output 30 action 
 
 After two years of exploring the CAN bus DIY side of LCC (Layout Command Control), with valuable guidance from Dr. David Harris, I transitioned from the Arduino Nano and MCP2515 modules to the **ESP32 DevKit 1** paired with the **SN65HVD230** transceiver modules. This move was made to take advantage of the ESP32’s significantly faster processing speed and much larger memory capacity compared to the Arduino Nano.
 
@@ -111,4 +111,22 @@ The SN65HVD230 transceiver draws relatively little current (~10–20 mA when act
 <img width="400" height="200" alt="sn65hvd230" src="https://github.com/user-attachments/assets/18df1758-c607-4747-a36c-9a62b442533e" />
 
 #### Checks before installing the firmware
+
+- Ensure you have the 4 Dupont connectors the right way around.
+
+#### Other Basic Nodes
+
+There are other repositories for different applications on a layout.
+
+- [2 Servo 8 I/O](https://github.com/johnmholmes/LCC_2servo8IO) The node that started my interest in LCC / OpenLCB. Limited input and outputs but still a powerful node. Hence its inclusion in the series.
+
+- [16 input](https://github.com/johnmholmes/LCC_16_Input_Node) The the 16 inputs allow for various ways to get senor or switches to transmit events on to the Can bus for other nodes to respond to.
+
+- [16 output](https://github.com/johnmholmes/LCC_16_Output_Node) This node allows for 40 actions to control the 16 output pins. So more than one effect can be used on each pin.
+
+- [8 Output 40 Action 8 input](https://github.com/johnmholmes/LCC_8Output40Actions_8Input_Node) This node bring both the outputs and inputs into one node.
+
+- [The route setter](https://github.com/johnmholmes/LCC_Route_Setter) This has 3 version inside of the repository. The 16 input version is ideal for a small mimic panel. To allow multiple turnouts to react to a single push button press. It staggers the events to reduce the load and servo power supply. The is also a version that does not use any inputs, but it take events from other nodes to trigger the different routes you wish to setup.
+
+
 
