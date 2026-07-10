@@ -70,7 +70,7 @@ This last section is used to get the different effects to work as you want them.
 
 <img width="900" height="270" alt="action 5" src="https://github.com/user-attachments/assets/4e1338bd-73e4-4f8b-abb5-be46c0919139" />
 
-##### LOW and HIGH 
+#### LOW and HIGH 
 
 The sliders do not have any effect in this mode as they are for turning on and off an LED.
 
@@ -78,10 +78,22 @@ The sliders do not have any effect in this mode as they are for turning on and o
 
 For this effect to work we have to change both values for this to work. You can set them with values if you wish to alter the flash rates.
 
-- both values set to 1 will cause the LED to flash approximately ever 100 milliseconds
-- Both values set to 100 would cause the LED to flash approximately every 10 seconds
+- both values set to 1 will cause the LED to flash approximately ever 100 milliseconds.
+- Both values set to 100 would cause the LED to flash approximately every 10 seconds.
 - The maximin time is about 25.5 seconds.
 - Setting the value differently will effect the On or Off Times for the LED. 
+- To stop the flashing effect you will need to have a Action that sets the pin to LOW.
+
+#### Double Strobe Flash Effect
+
+This is nice for road works LEDs this also requires both values to be set for both On and Off timing.
+
+- I would suggest something like Parameter 1 set to 1 and Parameter 2 set to 5. This will flash the LED two times quickly and then have an off period of about 500 milliseconds.
+- You can try different values to achieve the effect you want.
+
+#### Random Flicker Emulation
+
+This is to allow for random turning on lights either in or outside a building. Again both values need to be set.
 
 
 
