@@ -34,7 +34,7 @@ Key points about consumers:
 - Common behaviours include simple HIGH / LOW, timed pulses, flashing, servo movement, or complex sequences.
 - Multiple nodes (including the producing node itself) can consume the same event if taught to do so.
 
-#### Configuring Events in JMRI
+### Configuring Events in JMRI
 
 When setting up the node in JMRI, you can customize the default Event IDs to meet your layout’s specific needs.
 
