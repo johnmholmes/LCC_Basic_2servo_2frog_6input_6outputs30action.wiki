@@ -22,3 +22,47 @@ The 30 actions have been split into 3 groups of 10 actions as can be seen below.
 <img width="900" height="112" alt="action 1" src="https://github.com/user-attachments/assets/0eb933a1-9122-4407-a6fb-3c94ce868eff" />
 
 - Ensure you click on the right tab when teaching the events as you add more actions to the various output pins.
+
+#### Individual Action Tab
+
+Once you have clicked on a Action group you will be presented with 10 Action tabs. Choose the Action number you  wish to edit.
+
+- Each Action group use the same numbering system, so 1 to 10 this was done to reduce the code base.
+
+<img width="900" height="232" alt="action 2" src="https://github.com/user-attachments/assets/704537e6-7854-4550-9a7f-2e1583c71ca7" />
+
+- Each Action has its own description box of 23 characters you can use.
+- Each Action also has a consumed activation Event ID which we use to teach the output pin to react to. More details will be discussed in the Teaching Events section. 
+- Note we only have one event available. This allows for us to have more than one Action for a dedicated pin.
+
+#### Target Hardware Logic Pin
+
+We use the drop down list to setup which pin we are going to use for a particular Action. There are 5 possible effect, but you could have  different flash rates if you wish. Some pins you may only want two effects like HIGH and LOW.
+
+<img width="900" height="281" alt="action 3" src="https://github.com/user-attachments/assets/3679b905-b4bb-4412-a8ac-ec21d1172b60" />
+
+- Default on first install is None / Inactive
+- D22 On the righthand side of the shield
+- D23 On the righthand side of the shield
+- D13 On the lefthand side of the shield
+- D12 On the lefthand side of the shield
+- D14 On the lefthand side of the shield
+- D27 On the lefthand side of the shield
+
+- Once you selecta pin you will need to click on the "Write " button or "Save Changes" at the bottom of the page.
+
+#### Output Lighting Effect Type
+
+This is how you select the type of effect. it has 6 choices to choose from.
+
+<img width="900" height="212" alt="action 4" src="https://github.com/user-attachments/assets/27db189c-e864-4820-bd24-1ec4aa2ad90b" />
+
+- Default on first install None / (Idle Output)
+- Drive LOW (Ground Pin)
+- Drive HIGH (Supply 3.3 volts)
+- Asynchronous Flashing (You need to set the two delay time sliders) See next section.
+- Double Strobe Flash Effect (You need to set the two delay time sliders) See next section.
+- Random Flicker Emulation (You need to set the two delay time sliders) See next section.
+
+
+
