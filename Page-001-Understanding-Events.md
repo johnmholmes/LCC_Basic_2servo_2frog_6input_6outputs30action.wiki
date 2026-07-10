@@ -22,25 +22,14 @@ Key points about producers:
 
 ### Consumers
 
-A consumer is a node that listens for specific events on the LCC bus and reacts when it receives them.
-Consumers are typically connected to output devices such as:
+A consumer is a node that listens for specific events on the LCC bus and reacts when those events are received.
 
-- LEDs (for signals, indicators, or panel lights)
-- Servo motors or relays (for turnout control)
-- Sound modules
-- Other actuators
+- Consumers are typically connected to output devices such as LEDs, servos, relays, sound modules, etc.
+- Important: A node can also consume its own produced events. This powerful feature allows the node to react to its own inputs locally (for example, lighting local panel indicators, driving local signals, or triggering internal logic) without the events having to travel across the bus and back.
 
-When a consumer receives an event it has been configured to listen for, it changes the state of its outputs accordingly.
 Key points about consumers:
 
 - Each output can respond to one or more events.
-- A single output can react differently to an "on" event versus an "off" event.
-- Consumers can be programmed with behaviours such as:
-- Simple on/off control
-- Timed pulses (e.g. momentary activation)
-- Flashing or blinking patterns
-- Servo positioning
-- Complex sequences
-
-Multiple consumers across the layout can respond to the same event simultaneously. This is one of the powerful features of the event-driven architecture.
-
+- Outputs can react differently to “on” and “off” events.
+- Common behaviours include simple HIGH / LOW, timed pulses, flashing, servo movement, or complex sequences.
+- Multiple nodes (including the producing node itself) can consume the same event if taught to do so.
