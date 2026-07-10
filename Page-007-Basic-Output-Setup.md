@@ -64,5 +64,13 @@ This is how you select the type of effect. it has 6 choices to choose from.
 - Double Strobe Flash Effect (You need to set the two delay time sliders) See next section.
 - Random Flicker Emulation (You need to set the two delay time sliders) See next section.
 
+#### Delay Parameters
+
+This last section is used to get the different effects to work as you want them. You can choose a value between 0 and 255. Which offers a lot scope for different effects you may wish for your layout. Experimentation with different time values to see what happens.
+
+##### LOW and HIGH setting The sliders do not have any effect in this mode
+
+
+
 
 
