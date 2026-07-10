@@ -25,7 +25,7 @@ Key points about producers:
 A consumer is a node that listens for specific events on the LCC bus and reacts when those events are received.
 
 - Consumers are typically connected to output devices such as LEDs, servos, relays, sound modules, etc.
-- Important: A node can also consume its own produced events. This powerful feature allows the node to react to its own inputs locally (for example, lighting local panel indicators, driving local signals, or triggering internal logic) without the events having to travel across the bus and back.
+- Important: A node can also consume its own produced events. This powerful feature allows the node to react to its own inputs (for example, lighting local panel indicators, driving local signals, or triggering internal logic).
 
 Key points about consumers:
 
