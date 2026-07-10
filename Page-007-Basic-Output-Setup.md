@@ -95,5 +95,8 @@ This is nice for road works LEDs this also requires both values to be set for bo
 
 This is to allow for random turning on lights either in or outside a building. Again both values need to be set.
 
+- You will need to experiment with the values I would suggest starting with small values to get a feel for the length of time you require.
+- The higher value is not linier so extends the effect times more.
+
 
 
