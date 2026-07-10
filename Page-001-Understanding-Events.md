@@ -33,3 +33,15 @@ Key points about consumers:
 - Outputs can react differently to “on” and “off” events.
 - Common behaviours include simple HIGH / LOW, timed pulses, flashing, servo movement, or complex sequences.
 - Multiple nodes (including the producing node itself) can consume the same event if taught to do so.
+
+#### Configuring Events in JMRI
+
+When setting up the node in JMRI, you can customize the default Event IDs to meet your layout’s specific needs.
+
+The is done using the copy and paste technique:
+
+- Have the producer node generate the desired event.
+- Copy the Event ID shown in JMRI.
+- Paste that Event ID into the consumer(s) you want to respond to it. Or the other way around in some cases.
+
+This approach gives you full control over event routing and makes it easy to create complex behaviours such as signals, interlocking, or local feedback.
