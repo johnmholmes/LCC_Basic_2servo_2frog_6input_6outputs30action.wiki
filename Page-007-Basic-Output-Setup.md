@@ -68,11 +68,20 @@ This is how you select the type of effect. it has 6 choices to choose from.
 
 This last section is used to get the different effects to work as you want them. You can choose a value between 0 and 255. Which offers a lot scope for different effects you may wish for your layout. Experimentation with different time values to see what happens.
 
+<img width="900" height="270" alt="action 5" src="https://github.com/user-attachments/assets/4e1338bd-73e4-4f8b-abb5-be46c0919139" />
+
 ##### LOW and HIGH 
 
 The sliders do not have any effect in this mode as they are for turning on and off an LED.
 
+#### Asynchronous Flashing
 
+For this effect to work we have to change both values for this to work. You can set them with values if you wish to alter the flash rates.
+
+- both values set to 1 will cause the LED to flash approximately ever 100 milliseconds
+- Both values set to 100 would cause the LED to flash approximately every 10 seconds
+- The maximin time is about 25.5 seconds.
+- Setting the value differently will effect the On or Off Times for the LED. 
 
 
 
