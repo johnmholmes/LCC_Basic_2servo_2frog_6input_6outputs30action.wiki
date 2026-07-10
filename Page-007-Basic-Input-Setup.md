@@ -1,4 +1,4 @@
-## Basic Input Setup
+## Making The Node Yours For Input Setup
 
 The node firmware give you control over 6 inputs. These are all located on the righthand side of the sensor shield.
 
