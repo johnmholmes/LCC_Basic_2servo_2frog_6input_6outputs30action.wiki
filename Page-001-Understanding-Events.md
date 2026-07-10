@@ -20,3 +20,27 @@ Key points about producers:
 - Events can be sent immediately or with a user-configurable delay (useful for debounce, timed sequences, or realistic signalling behaviour).
 - Events are usually sent as a pair: an "active" (HIGH) event and an "inactive" (LOW) event, though this can vary by configuration.
 
+### Consumers
+
+A consumer is a node that listens for specific events on the LCC bus and reacts when it receives them.
+Consumers are typically connected to output devices such as:
+
+- LEDs (for signals, indicators, or panel lights)
+- Servo motors or relays (for turnout control)
+- Sound modules
+- Other actuators
+
+When a consumer receives an event it has been configured to listen for, it changes the state of its outputs accordingly.
+Key points about consumers:
+
+- Each output can respond to one or more events.
+- A single output can react differently to an "on" event versus an "off" event.
+- Consumers can be programmed with behaviours such as:
+- Simple on/off control
+- Timed pulses (e.g. momentary activation)
+- Flashing or blinking patterns
+- Servo positioning
+- Complex sequences
+
+Multiple consumers across the layout can respond to the same event simultaneously. This is one of the powerful features of the event-driven architecture.
+
