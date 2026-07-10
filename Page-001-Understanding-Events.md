@@ -1,0 +1,22 @@
+## Understanding Events
+
+LCC / OpenLCB is an event-driven protocol. Nodes communicate by producing and consuming events rather than constantly polling each other.
+A single node can act as:
+
+- A producer only,
+- A consumer only,
+- or both a producer and a consumer.
+
+This firmware supports both roles.
+
+### Producers
+
+A producer is typically a node connected to input devices such as buttons, switches, occupancy sensors, or other physical inputs.
+When the state of an input changes (e.g. a button is pressed or a sensor detects a train), the node produces one or more associated events on the LCC bus.
+Key points about producers:
+
+- Each input pin can be linked to one or more events.
+- A single state change can trigger multiple events if configured that way.
+- Events can be sent immediately or with a user-configurable delay (useful for debounce, timed sequences, or realistic signalling behaviour).
+- Events are usually sent as a pair: an "active" (HIGH) event and an "inactive" (LOW) event, though this can vary by configuration.
+
