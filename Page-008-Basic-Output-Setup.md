@@ -1,4 +1,4 @@
-## Basic Output Setup
+## ## Making The Node Yours For Output Setup
 
 The basic output setup screen looks very busy at first. Hence why I am showing this at the top. The reason this looks more complicated than the inputs, is because we use a term called "Actions". In this node we have 30 possible actions, that cover the 6 output pins.
 
