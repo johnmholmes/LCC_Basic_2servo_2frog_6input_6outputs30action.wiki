@@ -15,7 +15,7 @@ Basic overview of what is an "Action" allows for each pin to be changed from the
 - Double Strobe Flashing, Is another type of flashing.
 - Random Flicker, Might be handy for turning of lights inside or outside of a building.
 
-#### Action Group Tabs
+### Action Group Tabs
 
 The 30 actions have been split into 3 groups of 10 actions as can be seen below.
 
@@ -23,7 +23,7 @@ The 30 actions have been split into 3 groups of 10 actions as can be seen below.
 
 - Ensure you click on the right tab when teaching the events as you add more actions to the various output pins.
 
-#### Individual Action Tab
+### Individual Action Tab
 
 Once you have clicked on a Action group you will be presented with 10 Action tabs. Choose the Action number you  wish to edit.
 
@@ -35,7 +35,7 @@ Once you have clicked on a Action group you will be presented with 10 Action tab
 - Each Action also has a consumed activation Event ID which we use to teach the output pin to react to. More details will be discussed in the Teaching Events section. 
 - Note we only have one event available. This allows for us to have more than one Action for a dedicated pin.
 
-#### Target Hardware Logic Pin
+### Target Hardware Logic Pin
 
 We use the drop down list to setup which pin we are going to use for a particular Action. There are 5 possible effect, but you could have  different flash rates if you wish. Some pins you may only want two effects like HIGH and LOW.
 
@@ -51,7 +51,7 @@ We use the drop down list to setup which pin we are going to use for a particula
 
 - Once you selecta pin you will need to click on the "Write " button or "Save Changes" at the bottom of the page.
 
-#### Output Lighting Effect Type
+### Output Lighting Effect Type
 
 This is how you select the type of effect. it has 6 choices to choose from.
 
@@ -64,11 +64,13 @@ This is how you select the type of effect. it has 6 choices to choose from.
 - Double Strobe Flash Effect (You need to set the two delay time sliders) See next section.
 - Random Flicker Emulation (You need to set the two delay time sliders) See next section.
 
-#### Delay Parameters
+### Delay Parameters
 
 This last section is used to get the different effects to work as you want them. You can choose a value between 0 and 255. Which offers a lot scope for different effects you may wish for your layout. Experimentation with different time values to see what happens.
 
-##### LOW and HIGH setting The sliders do not have any effect in this mode
+##### LOW and HIGH 
+
+The sliders do not have any effect in this mode as they are for turning on and off an LED.
 
 
 
